@@ -9,7 +9,7 @@
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://streamlit.io/)
 [![arXiv](https://img.shields.io/badge/arXiv-Research-B31B1B.svg)](https://arxiv.org/)
 
-    <img src="assets/banner.png" alt="ArxivLens Banner" width="100%">
+<img src="assets/banner.png" alt="ArxivLens Banner" width="100%">
 </div>
 
 ---
