@@ -2,11 +2,12 @@
     <img src="assets/logo.png" alt="ArxivLens Logo" width="120">
     <h1>🔍 ArxivLens</h1>
     <p><strong>Intelligent arXiv Curation & RAG-Powered Research Assistant</strong></p>
+    <p>If you find this project useful, please consider giving it a ⭐ on GitHub!</p>
 
-    [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-    [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
-    [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://streamlit.io/)
-    [![arXiv](https://img.shields.io/badge/arXiv-Research-B31B1B.svg)](https://arxiv.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://streamlit.io/)
+[![arXiv](https://img.shields.io/badge/arXiv-Research-B31B1B.svg)](https://arxiv.org/)
 
     <img src="assets/banner.png" alt="ArxivLens Banner" width="100%">
 </div>
